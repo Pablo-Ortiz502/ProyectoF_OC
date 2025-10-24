@@ -1,0 +1,5 @@
+conf_ini
+encender_todo
+Ventilador: ON
+LED’S: ON
+conf:fin
